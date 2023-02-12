@@ -11,3 +11,7 @@ Welcome to Team 53's The Explorer Wiki
 * Part 4
      * Placeholder
 # Group Meeting Log
+| Date  | Description |
+| ------------- | ------------- |
+| 02/09/2023  |   |
+| 02/11/2023  | Discuss Project Part 2  |
