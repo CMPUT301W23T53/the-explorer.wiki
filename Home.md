@@ -15,7 +15,7 @@ Welcome to Team 53's The Explorer Wiki
 * Part 2
      * [User Stories](https://github.com/orgs/CMPUT301W23T53/projects/1)
      * [Project Description CRC Cards]()
-     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups)
+     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
      * Placeholder
 * Part 4
