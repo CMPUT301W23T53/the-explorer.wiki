@@ -2,7 +2,7 @@
 * Part 1
      * [Team Members](https://github.com/CMPUT301W23T53/the-explorer/blob/master/docs/team.txt)
 * Part 2
-     * [User Stories]()
+     * [User Stories](https://github.com/orgs/CMPUT301W23T53/projects/1)
      * [Project Description CRC Cards]()
      * [User Interface Mockups]()
 * Part 3
