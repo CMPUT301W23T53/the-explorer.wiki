@@ -14,4 +14,4 @@ Welcome to Team 53's The Explorer Wiki
 | Date  | Description |
 | ------------- | ------------- |
 | 02/09/2023  |   |
-| 02/11/2023  | Discuss Project Part 2  |
+| 02/11/2023  | Discussed Project Part 2  |
