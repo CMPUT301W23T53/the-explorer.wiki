@@ -14,7 +14,7 @@ Welcome to Team 53's The Explorer Wiki
      * [Team Members](https://github.com/CMPUT301W23T53/the-explorer/blob/master/docs/team.txt)
 * Part 2
      * [User Stories](https://github.com/orgs/CMPUT301W23T53/projects/1)
-     * [Project Description CRC Cards]()
+     * [Project Description CRC Cards](https://github.com/CMPUT301W23T53/the-explorer/wiki/Object-Oriented-Analysis)
      * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
      * Placeholder
