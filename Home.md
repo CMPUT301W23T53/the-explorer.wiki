@@ -1,4 +1,5 @@
 Welcome to Team 53's The Explorer Wiki
+# Team Members
 # Project Milestones
 * Part 1
      * [Team Members](https://github.com/CMPUT301W23T53/the-explorer/blob/master/docs/team.txt)
