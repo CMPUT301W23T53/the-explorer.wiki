@@ -1,1 +1,8 @@
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="375" height="687" src="https://app.uizard.io/p/02c11a0c/embed" allowfullscreen></iframe>
+# User Interface Mockup
+![UI Mockup](https://user-images.githubusercontent.com/44548987/218295330-ece4c269-cde4-4550-8e97-463f7597ea68.png)
+
+# Storyboard Sequence
+![Storyboard Sequence](https://user-images.githubusercontent.com/44548987/218295342-1eeb8fc1-4472-4b3c-9bee-2e6898dff636.png)
+
+The Mockups and StoryBoard were made with the help of uizard.io
+[https://app.uizard.io/p/02c11a0c](Click here to explore)
