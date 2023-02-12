@@ -1,5 +1,14 @@
 Welcome to Team 53's The Explorer Wiki
 # Team Members
+|     Name           |CCID|
+|----------------|-------------------------------|
+|Sashreek  Magan|`sashreek`            |
+|Gordon Chiang|`gchiang1`            |
+|Luofan Peng|`luofan1`|
+|Triet Pham|`huutriet`|
+|Shilong Luo|`sluo2`|
+|Andrew Rosario|`rosario2`|
+
 # Project Milestones
 * Part 1
      * [Team Members](https://github.com/CMPUT301W23T53/the-explorer/blob/master/docs/team.txt)
@@ -11,6 +20,7 @@ Welcome to Team 53's The Explorer Wiki
      * Placeholder
 * Part 4
      * Placeholder
+
 # Group Meeting Log
 | Date  | Description |
 | ------------- | ------------- |
