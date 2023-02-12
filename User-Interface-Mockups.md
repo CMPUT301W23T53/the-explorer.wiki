@@ -5,4 +5,4 @@
 ![Storyboard Sequence](https://user-images.githubusercontent.com/44548987/218295342-1eeb8fc1-4472-4b3c-9bee-2e6898dff636.png)
 
 The Mockups and StoryBoard were made with the help of uizard.io
-[https://app.uizard.io/p/02c11a0c](Click here to explore)
+[Click here to explore our UI](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups)
