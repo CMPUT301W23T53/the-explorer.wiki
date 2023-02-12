@@ -25,5 +25,4 @@ Welcome to Team 53's The Explorer Wiki
 | Date  | Description |
 | ------------- | ------------- |
 | 02/09/2023  |   [Minutes of Meeting](https://github.com/CMPUT301W23T53/the-explorer/files/10715402/MInutes.of.Meeting.9.Feb.2023.pdf)|
-
 | 02/11/2023  | Completed Discussion on Project Part 2  |
