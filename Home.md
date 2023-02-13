@@ -17,9 +17,9 @@ Welcome to Team 53's The Explorer Wiki
      * [Project Description CRC Cards](https://github.com/CMPUT301W23T53/the-explorer/wiki/Object-Oriented-Analysis)
      * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
-     * Placeholder
+     * TBD
 * Part 4
-     * Placeholder
+     * TBD
 
 # Group Meeting Log
 | Date  | Description |
