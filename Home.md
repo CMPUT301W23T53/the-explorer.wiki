@@ -17,7 +17,10 @@ Welcome to Team 53's The Explorer Wiki
      * [Project Description CRC Cards](https://github.com/CMPUT301W23T53/the-explorer/wiki/Object-Oriented-Analysis)
      * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
-     * TBD
+     * [Product Backlog](https://github.com/orgs/CMPUT301W23T53/projects/1)
+     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+     * [UML class diagram](https://docs.google.com/document/d/1TDK7yPkaV8RpK_glaJJybxi09wIaIGblbPsJLm_HUAU/edit)
+
 * Part 4
      * TBD
 
