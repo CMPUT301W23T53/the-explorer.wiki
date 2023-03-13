@@ -19,7 +19,9 @@ Welcome to Team 53's The Explorer Wiki
 * Part 3
      * [Product Backlog](https://github.com/orgs/CMPUT301W23T53/projects/1)
      * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-     * [UML class diagram](https://docs.google.com/document/d/1TDK7yPkaV8RpK_glaJJybxi09wIaIGblbPsJLm_HUAU/edit)
+     * [UML class diagram](https://docs.google.com/document/d/1TDK7yPkaV8RpK_glaJJybxi09wIaIGblbPsJLm_HUAU)
+![UML](https://user-images.githubusercontent.com/44548987/224843866-9c8fe68a-c94b-46ec-99d3-a7597baaf4f4.png)
+
 
 * Part 4
      * TBD
