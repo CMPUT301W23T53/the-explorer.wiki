@@ -23,12 +23,6 @@ Welcome to Team 53's The Explorer Wiki
 
 
 * Part 4
-     * TBD
-
-# Group Meeting Log
-| Date  | Description |
-| ------------- | ------------- |
-| 02/09/2023  |   [Minutes of Meeting](https://github.com/CMPUT301W23T53/the-explorer/files/10715402/MInutes.of.Meeting.9.Feb.2023.pdf)|
-| 02/11/2023  | Completed Discussion on Project Part 2  |
-| 02/16/2023  | [Minutes of Meeting](https://github.com/CMPUT301W23T53/the-explorer/blob/master/2.16Minutes%20of%20Meeting.txt)|
-| 03/01/2023 | Divided work between members |
+     * [Product Backlog](https://github.com/orgs/CMPUT301W23T53/projects/1)
+     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+     * [UML class diagram](https://github.com/CMPUT301W23T53/the-explorer/wiki/UML-Class-Diagram)
