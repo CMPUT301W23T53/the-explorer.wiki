@@ -23,6 +23,7 @@ Welcome to Team 53's The Explorer Wiki
 
 
 * Part 4
+     * [TA Feedback](https://github.com/CMPUT301W23T53/the-explorer/wiki/TA-feedback-on-the-previous-project-part)
      * [Product Backlog](https://github.com/orgs/CMPUT301W23T53/projects/1)
      * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T53/the-explorer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
      * [UML class diagram](https://github.com/CMPUT301W23T53/the-explorer/wiki/UML-Class-Diagram)
