@@ -1,13 +1,11 @@
-The Mockups and StoryBoard were made with the help of uizard.io
-[Click here to explore our UI](https://app.uizard.io/p/02c11a0c)
+The Mockups and StoryBoard
 
 # User Interface Mockup
-![UI Mockup](https://user-images.githubusercontent.com/44548987/218580941-269571d1-bb0f-4f8d-bcfc-c630e402e498.png)
-[UI Mockups.pdf](https://github.com/CMPUT301W23T53/the-explorer/files/10726514/UI.Mockups.pdf)
+<img width="810" alt="Screenshot 2023-04-03 at 1 13 36 PM" src="https://user-images.githubusercontent.com/44548987/229604846-3c0a3c97-8e76-4a87-b5e0-1739d94ee470.png">
+
+<img width="924" alt="Screenshot 2023-04-03 at 1 08 29 PM" src="https://user-images.githubusercontent.com/44548987/229603723-2fb598ae-2b03-43ec-9fb5-0c0539ac2040.png">
+
 
 # Storyboard Sequence
-![Storyboard Sequence](https://user-images.githubusercontent.com/44548987/218295342-1eeb8fc1-4472-4b3c-9bee-2e6898dff636.png)
-[Storyboard.pdf](https://github.com/CMPUT301W23T53/the-explorer/files/10726497/Storyboard.pdf)
+<img width="1155" alt="Screenshot 2023-04-03 at 1 04 00 PM" src="https://user-images.githubusercontent.com/44548987/229603088-e5299c8e-f354-4e13-913b-0b3a7c929005.png">
 
-Here is a pdf version for the mockup design. We haven't added every tiny detail at this moment because we want to know if the client likes this initial version or not.
-[Wireframes](https://github.com/CMPUT301W23T53/the-explorer/files/10726464/export.pdf)
